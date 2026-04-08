@@ -1,0 +1,1 @@
+"""Solana meme bot package."""
